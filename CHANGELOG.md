@@ -6,6 +6,14 @@ as a comment in the project's `Cargo.toml` manifest and is preserved verbatim so
 the institutional memory is not lost. Future releases (0.19.1+) will be recorded
 in standard Markdown sections at the top of this file as they ship.
 
+## 0.19.3 — 2026-12-08 — security: serde_json 1.0.157
+
+- `Cargo.toml`: `serde_json` exact pin moved from `=1.0.149` to
+  `=1.0.157`, which fixes a published serde_json advisory. Keeps the
+  project's exact-pin discipline. readex only uses `serde_json::from_str`
+  for JSON-LD metadata.
+- No source-code change. No public API change. PATCH.
+
 ## 0.19.2 — 2026-05-26 — test-coverage push (no runtime change)
 
 - Test-coverage initiative: added ~22.7K lines of inline `#[cfg(test)]

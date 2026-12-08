@@ -3,7 +3,7 @@ members = ["benchmark"]
 
 [package]
 name = "readex"
-version = "0.19.2"
+version = "0.19.3"
 edition = "2024"
 rust-version = "1.85"
 authors = ["Martin Davidson <martingdavidson@gmail.com>"]
@@ -57,7 +57,7 @@ web_atoms = "=0.2.4"
 # Pure-algorithm dependencies, pinned exactly per the project's
 # new-dependency discipline. See CHANGELOG.md for per-version rationale.
 regex = "=1.12.3"
-serde_json = "=1.0.149"
+serde_json = "=1.0.157"
 unicode-normalization = "=0.1.25"
 
 [dev-dependencies]
